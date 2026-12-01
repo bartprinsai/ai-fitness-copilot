@@ -7,3 +7,6 @@ scripts/node_modules/
 # Tests (tests/): Playwright and other dev dependencies, and test output (screenshots, logs)
 node_modules/
 tests/output/
+
+# One-off import of November 2026 workouts: contains personal training data and a uid — never commit
+scripts/import-workouts-2026-11.js
